@@ -1,5 +1,3 @@
-# Mahiru-Launcher
-Android launcher for Minecraft Java Edition server
 # Mahiru Launcher v4.38
 
 > **把一台 Minecraft Java 服务器，装进 Android 手机。**
